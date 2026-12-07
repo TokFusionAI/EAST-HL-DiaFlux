@@ -1,0 +1,17 @@
+# data and generated outputs are never published
+data/
+outputs/
+*.h5
+*.npz
+*.npy
+*.pkl
+*.xlsx
+*.csv
+*.pdf
+*.png
+# python
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
